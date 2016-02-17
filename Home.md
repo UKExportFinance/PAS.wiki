@@ -1,6 +1,6 @@
 Welcome to the PAS wiki!
 
-Default admin details:
+Default admin details:<br>
 
-User name: admin
-Password: Example 1
+User name: admin<br>
+Password: Example1<br>
